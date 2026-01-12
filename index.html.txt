@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Diamond Beach — 4 giugno 2023</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #0f0f12;
+      color: #e6e6e6;
+      font-family: "Georgia", "Times New Roman", serif;
+    }
+
+    .container {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+      box-sizing: border-box;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      font-weight: normal;
+      margin-bottom: 0.2em;
+      letter-spacing: 0.02em;
+    }
+
+    h2 {
+      font-size: 1rem;
+      font-weight: normal;
+      margin-top: 0;
+      margin-bottom: 2em;
+      opacity: 0.75;
+    }
+
+    img {
+      max-width: 90%;
+      max-height: 70vh;
+      object-fit: contain;
+      margin-bottom: 2em;
+    }
+
+    .date {
+      font-size: 0.9rem;
+      opacity: 0.6;
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Diamond Beach</h1>
+    <h2>Islanda</h2>
+
+    <!-- Sostituisci "diamond-beach.jpg" con il nome reale dell'immagine -->
+    <img src="diamond-beach.jpg" alt="Diamond Beach, Islanda">
+
+    <div class="date">4 giugno 2023</div>
+  </div>
+</body>
+</html>
